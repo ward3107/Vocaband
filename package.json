@@ -119,7 +119,7 @@
   "devDependencies": {
     "@capacitor/cli": "^8.5.3",
     "@cloudflare/puppeteer": "^1.4.0",
-    "@cloudflare/vite-plugin": "^1.63.1",
+    "@cloudflare/vite-plugin": "^2.0.1",
     "@electric-sql/pglite": "^0.5.16",
     "@eslint/js": "^10.0.1",
     "@google/generative-ai": "^0.24.1",
