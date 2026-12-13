@@ -117,7 +117,7 @@
     "deepmerge": "3.3.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.5.3",
+    "@capacitor/cli": "^9.1.1",
     "@cloudflare/puppeteer": "^1.4.0",
     "@cloudflare/vite-plugin": "^1.63.1",
     "@electric-sql/pglite": "^0.5.16",
